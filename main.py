@@ -82,29 +82,33 @@ def main():
     Filmes.inserir_filme("Top Gun: Maverick","Ação","Pendente",0.0)
     Filmes.inserir_filme("Anora","Drama","ASSISTIDO",6.5)
 
-    while True:
-        mostrar_menu()
-        opcao = input("Digite a opção: ")
-        match opcao:
-            case "1":
-                insert()
-            case "2":
-                listar()
-            case "3":
-                atualizar_titulo()
-            case "4":
-                atualizar_genero()
-            case "5":
-                atualizar_status()
-            case "6":
-                atualizar_nota()
-            case "7":
-                excluir()
-            case "0":
-                print("👋 Saindo...")
-                sys.exit(0)
-            case _:
-                print("⚠️ Opção inválida.")
+    try:
+        while True:
+            mostrar_menu()
+            opcao = input("Digite a opção: ")
+            match opcao:
+                case "1":
+                    insert()
+                case "2":
+                    listar()
+                case "3":
+                    atualizar_titulo()
+                case "4":
+                    atualizar_genero()
+                case "5":
+                    atualizar_status()
+                case "6":
+                    atualizar_nota()
+                case "7":
+                    excluir()
+                case "0":
+                    print("👋 Saindo...")
+                    sys.exit(0)
+                case _:
+                    print("⚠️ Opção inválida.")
+    except KeyboardInterrupt:
+        print("\nPrograma encerrado pelo usuário.")
+        sys.exit(0)
 
 if __name__ == "__main__":
     main()
