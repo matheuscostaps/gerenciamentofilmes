@@ -28,5 +28,5 @@ Com ele, você pode inserir novos títulos, atualizar informações, excluir reg
    cd gerenciamentofilmes
 
 ## Criado por:
-Alysson Kennedy De Oliveira Carvalho
-Matheus Costa Pessanha
+- Alysson Kennedy De Oliveira Carvalho
+- Matheus Costa Pessanha
